@@ -146,7 +146,8 @@ class ResultWriter:
 			for test in results.tests:
 				if test.status == "pass":
 					rich_results.push_back(" %s [color=yellow]passed ✔[/color]" % test.name)
-				else:
+			for test in results.tests:
+				if test.status != "pass":
 					rich_results.push_back(
 						" %s [color=pink]failed: %s[/color]" % [test.name, test.message]
 					)
