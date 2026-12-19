@@ -1,0 +1,5 @@
+{
+  "blurb": "GDScript is a gradually typed, object-oriented, imperative scripting language created for (and is generally used only with) Godot Engine. As such, it's heavily optimized around Godot's scene-based architecture, and has native support for data types like Color, Plane, Transform2D and other game specific constructs.",
+  "authors": [],
+  "contributors": []
+}
