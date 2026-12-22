@@ -160,7 +160,7 @@ func test_sequence_of_two_non_stop_codons_does_not_translate_to_a_stop_codon(sol
 	return [got, want, "proteins(%s) = %s, expected %s" % ["AUGAUG", got, want]]
 
 
-func test_unknown_amino_acids_not_part_of_a_codon_can_t_translate(solution_script):
+func test_unknown_nucleotides_not_part_of_a_codon_can_t_translate(solution_script):
 	var got = solution_script.proteins("XYZ")
 	var want = null
 	return [got, want, "proteins(%s) = %s, expected %s" % ["XYZ", got, want]]

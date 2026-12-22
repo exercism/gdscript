@@ -5,7 +5,7 @@ func test_orange_orange_black_and_red(solution_script):
 	return [got, want, "label_decoder(%s) = %s, expected %s" % [colors, got, want]]
 
 
-func test_blue_gray_brown_and_violet(solution_script):
+func test_blue_grey_brown_and_violet(solution_script):
 	var colors = ["blue", "grey", "brown", "violet"]
 	var want = "680 ohms ±0.1%"
 	var got = solution_script.label_decoder(colors)
@@ -19,7 +19,7 @@ func test_red_black_red_and_green(solution_script):
 	return [got, want, "label_decoder(%s) = %s, expected %s" % [colors, got, want]]
 
 
-func test_green_brownm_orange_and_grey(solution_script):
+func test_green_brown_orange_and_grey(solution_script):
 	var colors = ["green", "brown", "orange", "grey"]
 	var want = "51 kiloohms ±0.05%"
 	var got = solution_script.label_decoder(colors)
@@ -47,14 +47,14 @@ func test_red_green_yellow_yellow_and_brown(solution_script):
 	return [got, want, "label_decoder(%s) = %s, expected %s" % [colors, got, want]]
 
 
-func test_blue_gray_white_brown_and_brown(solution_script):
+func test_blue_grey_white_brown_and_brown(solution_script):
 	var colors = ["blue", "grey", "white", "brown", "brown"]
 	var want = "6.89 kiloohms ±1%"
 	var got = solution_script.label_decoder(colors)
 	return [got, want, "label_decoder(%s) = %s, expected %s" % [colors, got, want]]
 
 
-func test_violet_orange_red_and_gray(solution_script):
+func test_violet_orange_red_and_grey(solution_script):
 	var colors = ["violet", "orange", "red", "grey"]
 	var want = "7.3 kiloohms ±0.05%"
 	var got = solution_script.label_decoder(colors)

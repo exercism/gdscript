@@ -70,7 +70,7 @@ func test_11m_in_the_eleventh_month_translates_to_the_first_workday_of_the_eleve
 	return [got, want, "delivery_date(%s, %s) = %s, expected %s" % ["2013-11-21T15:30:00", "11M", got, want]]
 
 
-func test_4m_in_the_ninth_month_translates_to_the_first_workday_of_the_fourth_month_of_next_year(solution_script):
+func test_4m_in_the_eleventh_month_translates_to_the_first_workday_of_the_fourth_month_of_next_year(solution_script):
 	var got = solution_script.delivery_date("2019-11-18T15:15:00", "4M")
 	var want = "2020-04-01T08:00:00"
 	return [got, want, "delivery_date(%s, %s) = %s, expected %s" % ["2019-11-18T15:15:00", "4M", got, want]]
