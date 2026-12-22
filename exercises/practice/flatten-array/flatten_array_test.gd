@@ -33,7 +33,7 @@ func test_5_level_nesting(solution_script):
 	return [got, want, "flatten(%s) = %s, expected %s" % [inputs, got, want]]
 
 
-func test_6_level_nesting(solution_script):
+func test_5_level_nesting_with_multiple_nested_arrays(solution_script):
 	var inputs = [1, [2, [[3]], [4, [[5]]], 6, 7], 8]
 	var want = [1, 2, 3, 4, 5, 6, 7, 8]
 	var got = solution_script.flatten(inputs)
@@ -61,7 +61,7 @@ func test_consecutive_null_values_in_the_middle_of_the_array_are_omitted_from_th
 	return [got, want, "flatten(%s) = %s, expected %s" % [inputs, got, want]]
 
 
-func test_6_level_nested_array_with_null_values(solution_script):
+func test_4_level_nested_array_with_null_values(solution_script):
 	var inputs = [0, 2, [[2, 3], 8, [[100]], null, [[null]]], -2]
 	var want = [0, 2, 2, 3, 8, 100, -2]
 	var got = solution_script.flatten(inputs)
