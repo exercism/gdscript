@@ -1,2 +1,2 @@
-func two_fer():
+func two_fer(name):
 	pass
