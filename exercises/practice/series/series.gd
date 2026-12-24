@@ -1,2 +1,2 @@
-func slices(series: String, slice_length: int):
+func slices(series, slice_length):
 	pass
