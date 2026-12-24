@@ -1,2 +1,2 @@
-func sum(factors: Array, limit: int):
+func sum(factors, limit):
 	pass
