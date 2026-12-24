@@ -1,2 +1,2 @@
-func recite(start_verse: int, end_verse: int) -> String:
+func recite(start_verse, end_verse):
 	return ""
