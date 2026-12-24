@@ -1,6 +1,6 @@
-func encode(numbers: Array):
+func encode(numbers):
 	pass
 
 
-func decode(encoded: Array):
+func decode(encoded):
 	pass
