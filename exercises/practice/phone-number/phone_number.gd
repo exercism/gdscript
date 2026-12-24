@@ -1,2 +1,2 @@
-func clean(number: String):
+func clean(number):
 	pass
