@@ -1,5 +1,5 @@
-@export var score: int
-@export var lst: Array:
+@export var score
+@export var lst:
 	get = _get_lst
 
 
