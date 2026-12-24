@@ -1,2 +1,2 @@
-func distance(strand1: String, strand2: String) -> int:
+func distance(strand1, strand2):
 	pass
