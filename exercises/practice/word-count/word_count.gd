@@ -1,2 +1,2 @@
-func count_words(sentence: String):
+func count_words(sentence):
 	pass

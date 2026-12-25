@@ -1,2 +1,2 @@
-func simulate_game(player_a: Array, player_b: Array) -> Dictionary:
+func simulate_game(player_a, player_b):
 	pass

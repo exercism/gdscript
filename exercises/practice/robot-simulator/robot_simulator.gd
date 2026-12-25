@@ -1,6 +1,6 @@
-@export var position: Vector2i
-@export var direction: Vector2i
+@export var position
+@export var direction
 
 
-func move(instructions: String):
+func move(instructions):
 	pass

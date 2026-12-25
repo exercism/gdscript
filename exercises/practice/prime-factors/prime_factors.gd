@@ -1,2 +1,2 @@
-func factors(number: int) -> Array:
+func factors(number):
 	return []

@@ -1,2 +1,2 @@
-func transform(legacy: Dictionary) -> Dictionary:
+func transform(legacy):
 	pass

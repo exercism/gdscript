@@ -1,6 +1,6 @@
 class Rational:
-	@export var numer: int
-	@export var denom: int
+	@export var numer
+	@export var denom
 
 	func _init(numer, denom):
 		pass

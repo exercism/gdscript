@@ -1,2 +1,2 @@
-func steps(number: int):
+func steps(number):
 	pass

@@ -1,2 +1,2 @@
-func measure(one: int, two: int, goal: int, start: String):
+func measure(one, two, goal, start):
 	pass

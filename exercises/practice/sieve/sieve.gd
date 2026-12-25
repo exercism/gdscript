@@ -1,2 +1,2 @@
-func primes(limit: int):
+func primes(limit):
 	pass

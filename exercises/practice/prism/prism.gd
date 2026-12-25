@@ -1,2 +1,2 @@
-func find_sequence(position: Vector2, angle: float, prisms: Array):
+func find_sequence(position, angle, prisms):
 	pass

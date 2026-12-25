@@ -1,2 +1,2 @@
-func commands(number: int):
+func commands(number):
 	pass

@@ -1,2 +1,2 @@
-func classify(number: int):
+func classify(number):
 	pass

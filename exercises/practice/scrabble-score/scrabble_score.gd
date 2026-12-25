@@ -1,2 +1,2 @@
-func score(word: String):
+func score(word):
 	pass

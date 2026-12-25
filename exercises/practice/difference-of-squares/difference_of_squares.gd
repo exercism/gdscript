@@ -1,10 +1,10 @@
-func sum_of_squares(num: int) -> int:
+func sum_of_squares(num):
 	pass
 
 
-func square_of_sum(num: int) -> int:
+func square_of_sum(num):
 	pass
 
 
-func difference_of_squares(num: int) -> int:
+func difference_of_squares(num):
 	pass

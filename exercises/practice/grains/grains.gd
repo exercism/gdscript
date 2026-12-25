@@ -1,4 +1,4 @@
-func square(num: int):
+func square(num):
 	pass
 
 

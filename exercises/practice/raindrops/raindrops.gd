@@ -1,2 +1,2 @@
-func convert(number: int):
+func convert(number):
 	pass

@@ -1,2 +1,2 @@
-func delivery_date(start: String, description: String):
+func delivery_date(start, description):
 	pass

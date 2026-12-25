@@ -1,2 +1,2 @@
-func sublist(list_one: Array, list_two: Array) -> String:
+func sublist(list_one, list_two):
 	return ""

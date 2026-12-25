@@ -1,2 +1,2 @@
-func is_paired(data: String) -> bool:
+func is_paired(data):
 	return false

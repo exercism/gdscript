@@ -1,2 +1,2 @@
-func response(message: String) -> String:
+func response(message):
 	pass
