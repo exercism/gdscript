@@ -164,10 +164,10 @@ class ResultWriter:
 
 		https://exercism.org/docs/building/tooling/test-runners/interface
 
-		This method automatically adds `'version' = 2` to the results.
+		This method automatically adds the `features` to the results.
 		"""
-		# Due to keys not being sorted, `version` should be inserted first
-		var full_results = {"version": 2}
+		# Due to keys not being sorted, `features` should be inserted first
+		var full_results = {"features": {"tests": ["results_per_test"]}}
 		full_results.merge(results)
 
 		var pretty_results = JSON.stringify(full_results, "  ", false)
