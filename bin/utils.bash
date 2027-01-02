@@ -64,7 +64,7 @@ write_project_file() {
         printf 'config_version=5\n\n'
         printf '[application]\n'
         printf 'config/name="Exercism - %s"\n' "$name"
-        printf 'config/features=PackedStringArray("4.7")\n'
+        printf 'config/features=PackedStringArray("4.8")\n'
         printf '[debug]\n'
         printf 'file_logging/enable_file_logging.pc=false\n'
     } > "${exercise}/project.godot"

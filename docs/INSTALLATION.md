@@ -16,7 +16,7 @@ After completing the installation, you can verify if the CLI was installed succe
 godot --version
 ```
 
-This track uses Godot version 4.7.2.
+This track uses Godot version 4.8.
 
 [godot-engine]: https://godotengine.org/
 [download]: https://godotengine.org/download/

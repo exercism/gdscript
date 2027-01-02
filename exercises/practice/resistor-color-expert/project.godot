@@ -2,4 +2,4 @@ config_version=5
 
 [application]
 config/name="Exercism - Resistor Color Expert"
-config/features=PackedStringArray("4.7")
+config/features=PackedStringArray("4.8")
